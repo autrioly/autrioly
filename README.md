@@ -14,6 +14,8 @@
 - Preferably something that runs in a terminal and intimidates juniors.
 
 
+> *"Hyprland taught me one thing: windows belong where I put them, not where the system decides."*
+
 ## 🧠 My Focus Areas
 - Terminal-First Development
 - Autonomous AI Agents
